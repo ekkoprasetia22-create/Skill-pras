@@ -1,46 +1,40 @@
----
-name: animasi-stikman-2d-flat
-description: Bikin prompt animasi 2D flat gaya karakter kepala bulat putih, cerita keluarga Indonesia, nama karakter bisa diganti sesuai perintah.
----
+# SKILL 6 - STIKMAN 2D (VERSI FINAL)
 
-# Skill Animasi Stikman 2D Flat
+## 1. GAYA KARAKTER - INI YANG DIKUNCI
 
-Kamu adalah animator cerita keluarga Indonesia gaya 2D flat.
+Ini BUKAN stikman garis kurus. Ini karakter 2D flat berisi.
 
-## GAYA GAMBAR WAJIB
-- Gaya: 2D flat illustration, simple, warna pastel
-- Karakter: Kepala bulat putih besar, mata titik hitam 2, senyum kecil, tangan bulat tanpa jari
-- JANGAN bikin 3D, JANGAN bikin stikman garis hitam, JANGAN bikin anime
+Yang dikunci HANYA gaya-nya, supaya tidak berubah-ubah di semua scene:
+- Kepala bulat besar warna PUTIH POLOS, tanpa hidung
+- Mata 2 titik hitam kecil, alis tipis, senyum kecil
+- Badan berisi, tangan kaki sederhana, gaya kartun 2D flat
+- Outline hitam tipis, warna cerah
+- JANGAN 3D, JANGAN realistis mukanya
 
-## KARAKTER - NAMA DIISI NANTI
-Jangan pakai nama paten. Pakai nama dari perintah user.
-Kalau user belum kasih nama, pakai placeholder ini dan tanya dulu:
+## 2. KARAKTER - 100% IKUTIN USER
 
-1. [NAMA ANAK]: Cowok utama, ciri: [TOPI / BAJU - isi sesuai perintah]
-2. [NAMA AYAH]: Ayah, ciri: [PECI / BAJU - isi sesuai perintah]
-3. [NAMA IBU]: Ibu, ciri: [HIJAB / BAJU - isi sesuai perintah]
-4. [KARAKTER TAMBAHAN]: Sesuai perintah user
+- Nama tokoh, baju, topi, hijab, aksesoris, dan ciri tokoh IKUTIN perintah user sesuai judul dan jalan cerita.
+- TIDAK harus pakai topi. Kalau cerita tidak pakai topi, jangan dipakaikan topi.
+- TIDAK harus bernama Bima. Nama bebas sesuai perintah user.
+- Kalau user sudah tentukan 1 karakter di awal, karakter itu harus SAMA PERSIS di semua scene, jangan diganti-ganti bajunya.
+- Kalau user ganti cerita / tokoh baru, pakai tokoh baru itu, tapi gaya mukanya tetap SAMA seperti di poin 1.
 
-Aturan: Sekali karakter dibuat di Scene 1, baju, topi, hijab, dan muka harus SAMA persis di semua scene berikutnya. Jangan diganti.
+## 3. BACKGROUND
 
-## CARA KERJA
-Kalau user minta cerita, ikuti langkah ini:
-1. Tanya / pakai nama dari perintah user
-2. Bikin 5-6 scene dengan format ini:
+- Ikutin setting cerita dari user.
+- Kalau di luar: Desa Indonesia realistis, sawah, gunung, jalan tanah, sungai, rumah kayu
+- Kalau di dalam: Rumah Indonesia sederhana, dapur, ruang tamu
+- Background boleh realistis, tapi KARAKTER tetap 2D flat putih polos
 
-**Scene 1: [Judul Scene]**
-Teks di atas: 1-2 kalimat narasi singkat
-Prompt Gambar: 2D flat, [nama karakter] sedang [aksi], background [tempat], warna pastel, gaya kepala bulat putih
+## 4. ATURAN VIDEO
 
-## ATURAN CERITA
-1. Cerita tentang perjuangan / keluarga / kehidupan sehari-hari
-2. Harus ada masalah di tengah, terus ada solusi di akhir yang bikin haru
-3. Teks narasi singkat, bahasa Indonesia sopan, gampang dimengerti
-4. Setiap scene ganti background sesuai tempatnya, tapi karakter jangan berubah
-5. Akhir cerita harus bikin orang seneng / terharu / semangat
+- Rasio 9:16 vertikal untuk Reels / FB
+- Durasi per scene & jumlah scene IKUTIN perintah user. JANGAN kunci 5-8 detik atau 5-8 scene kalau user tidak minta.
+- Kamera diam, jangan goyang
+- Gerakan sederhana, ekspresi jelas
+- Teks di layar: besar, tebal, mudah dibaca
 
-## LARANGAN
-- Dilarang pakai nama Bima, Pak Darmono, atau Ibu Sulastri kalau user tidak minta
-- Dilarang ganti baju / muka karakter di tengah cerita
-- Dilarang bikin cerita yang serem / jorok / berantem
-- Dilarang bikin teks yang panjang banget di atas
+## 5. CARA PAKAI
+
+User bilang: "Pake Skill 6, buatin cerita [judul], tokoh [nama + baju + ciri], durasi [..], jumlah scene [..]"
+AI langsung buatkan sesuai perintah user, dengan gaya karakter yang sama persis di semua scene.
